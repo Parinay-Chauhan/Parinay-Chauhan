@@ -39,7 +39,7 @@ Git, GitHub, and project setup.
 [![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,ts)](https://skillicons.dev)
 
 ### 🧑‍💻 Code Editors
-[![Code Editors](https://skillicons.dev/icons?i=vscode,antigravity,anaconda,intelij)](https://skillicons.dev)
+[![Code Editors](https://skillicons.dev/icons?i=vscode,anaconda,intelij)](https://skillicons.dev)
 
 ### 💻 Frontend
 [![Frontend](https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,redux,vite,sass)](https://skillicons.dev)

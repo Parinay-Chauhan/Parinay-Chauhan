@@ -46,17 +46,18 @@ Git, GitHub, and project setup.
   </tr>
 </table>
 
-## 🛠️ Flagship open source
+## 🛠️ Projects
 
 <!--START_SECTION:projects-->
-| Project | What it is | --- | --- | ---: | ---: |
-| [**AI-SEO-Rank-Tracker**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | A modern, production-grade AI SEO intelligence platform that combines headless web scraping, Google Gemini AI audits, and automated SERP keyword rank tracking into one unified dashboard. |
-| [**JobMatrix**](https://github.com/Parinay-Chauhan/JobMatrix) | A full-stack recruitment platform built with the MERN stack (MongoDB, Express 5, React 19, Node.js) with TypeScript on the frontend. Features a dark glassmorphic design system, a client-side heuristic ATS resume keyword optimizer, real-time WebSocket notifications, an applicant tracking pipeline, and a hardened authentication system with SHA-256 hashed refresh tokens, rate limiting, and Zod request validation. |
-| [**ULTRONE**](https://github.com/Parinay-Chauhan/Ultrone) | ULTRON is an intelligent, full-stack AI Writing Assistant designed to help users from the first draft to the final edit. Powered by Google's Gemini AI and built with a modern React frontend and a robust Node.js backend, ULTRON offers a seamless, real-time chat experience to make you write better and faster.
-| [**JanathaGarage**](https://github.com/Parinay-Chauhan/JanathaGarage) | A modern, production-grade on-demand marketplace connecting vehicle owners and households with verified mechanics, electricians, and technicians in real-time. |
-| [**Luxi-Luther**](https://github.com/Parinay-Chauhan/Luxi-luther) | 
-| [**Vital**](https://github.com/Parinay-Chauhan/Vital-main) | A production-ready full-stack platform that delivers personalized, scientifically-grounded dietary supplement recommendations using Biomedical Natural Language Processing (NER) and the NIH Dietary Supplement Label Database (DSLD). |
-| [**Moterbike**](https://github.com/Parinay-Chauhan/Moterbike) | A single‑page experience for Royal Enfield (Greater Kailash) with interactive bike highlights, comparison engine, EMI calculator, parallax sections, and WhatsApp lead capture. |
+| Project | What it is |
+| :--- | :--- |
+| [**AI-SEO-Rank-Tracker**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | AI SEO intelligence platform combining headless web scraping, Google Gemini AI audits, and automated SERP keyword rank tracking. |
+| [**JobMatrix**](https://github.com/Parinay-Chauhan/JobMatrix) | Full-stack MERN (MongoDB, Express 5, React 19, Node.js + TypeScript) recruitment platform with ATS resume optimizer, real-time WebSockets, and hardened auth. |
+| [**ULTRONE**](https://github.com/Parinay-Chauhan/Ultrone) | Full-stack AI writing assistant powered by Google Gemini AI with a React frontend and Node.js backend. |
+| [**JanathaGarage**](https://github.com/Parinay-Chauhan/JanathaGarage) | On-demand marketplace connecting vehicle owners and households with verified mechanics, electricians, and technicians in real time. |
+| [**Luxi-Luther**](https://github.com/Parinay-Chauhan/Luxi-luther) | Online storefront built for showcasing and browsing curated products. |
+| [**Vital**](https://github.com/Parinay-Chauhan/Vital-main) | Full-stack supplement recommendation platform using Biomedical NER and the NIH DSLD database. |
+| [**Moterbike**](https://github.com/Parinay-Chauhan/Moterbike) | Single-page Royal Enfield experience with bike highlights, comparison engine, EMI calculator, and WhatsApp lead capture. |
 <!--END_SECTION:projects-->
 
 <p align="left">

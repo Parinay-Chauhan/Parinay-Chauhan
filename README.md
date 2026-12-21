@@ -1,5 +1,6 @@
 <p align="center">
-# Hi, I'm Parinay Chauhan
+<h1>Hi, I'm Parinay Chauhan
+</h1> 
 </p>
 
 <p align="center">

@@ -27,10 +27,10 @@
 
 <table align="center">
   <tr>
-    <td align="center"><h2>300+</h2>DSA Problems<br>Solved</td>
-    <td align="center"><h2>10+</h2>Projects Built<br></td>
-    <td align="center"><h2>15+</h2>core<br>Technologies</td>
-    <td align="center"><h2>25+</h2>Code<br>Repositories</td>
+    <td align="center"><h3>300+</h3>DSA Problems Solved</td>
+    <td align="center"><h3>10+</h3>Projects Built</td>
+    <td align="center"><h3>15+</h3>Core Technologies</td>
+    <td align="center"><h3>25+</h3>Code Repositories</td>
   </tr>
 </table>
 

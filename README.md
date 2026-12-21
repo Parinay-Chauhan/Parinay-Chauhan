@@ -1,7 +1,7 @@
-<p align="center">
-<h1>Hi, I'm Parinay Chauhan
+
+<h1 align="center">Hi, I'm Parinay Chauhan
 </h1> 
-</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parinay-chauhan-610763300/">

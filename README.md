@@ -81,12 +81,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/output/github-snake-dark.svg" />
   </picture>
 </p>
-<br/>
 
   <!-- Streak Stats (With Force Refresh) -->
   <a href="https://github.com/Parinay-Chauhan">

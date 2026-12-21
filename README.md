@@ -1,4 +1,6 @@
+<p align="center">
 # Hi, I'm Parinay Chauhan
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parinay-chauhan-610763300/">

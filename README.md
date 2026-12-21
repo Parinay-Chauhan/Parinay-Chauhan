@@ -54,25 +54,25 @@
 [![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,ts)](https://skillicons.dev)
 
 ### 🧑‍💻 Code Editors
-[![Code Editors](https://skillicons.dev/icons?i=vscode,anaconda,intelij)](https://skillicons.dev)
+[![Code Editors](https://skillicons.dev/icons?i=vscode,anaconda,idea,replit)](https://skillicons.dev)
 
 ### 💻 Frontend
 [![Frontend](https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,redux,vite,sass)](https://skillicons.dev)
 
 ### 💻 Backend and Database
-[![Backend and Database](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,supabase)](https://skillicons.dev)
+[![Backend and Database](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,supabase,neondb,cloudinary)](https://skillicons.dev)
 
 ### 🧑‍💻 Software
 [![Software](https://skillicons.dev/icons?i=figma,framer)](https://skillicons.dev)
 
 ### 💻 Cloud
-[![Cloud](https://skillicons.dev/icons?i=aws)](https://skillicons.dev)
+[![Cloud](https://skillicons.dev/icons?i=aws,vercel,render,railway)](https://skillicons.dev)
 
 ### 🧑‍💻 Operating Systems
-[![Operating Systems](https://skillicons.dev/icons?i=linux,macos)](https://skillicons.dev)
+[![Operating Systems](https://skillicons.dev/icons?i=linux,windows,mac)](https://skillicons.dev)
 
 ### 🧑‍💻 Other
-[![Other](https://skillicons.dev/icons?i=docker,kubernetes,readhat)](https://skillicons.dev)
+[![Other](https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,gitlab)](https://skillicons.dev)
 <br/>
 </p>
 <br/>

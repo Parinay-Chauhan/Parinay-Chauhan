@@ -30,7 +30,7 @@
     <td align="center"><h3>300+</h3>DSA Problems Solved</td>
     <td align="center"><h3>10+</h3>Projects Built</td>
     <td align="center"><h3>15+</h3>Core Technologies</td>
-    <td align="center"><h3>25+</h3>Code Repositories</td>
+    <td align="center"><h3>45+</h3>Code Repositories</td>
   </tr>
 </table>
 

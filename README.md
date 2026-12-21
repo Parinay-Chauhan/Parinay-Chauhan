@@ -1,5 +1,4 @@
-Hi My name is Parinay Chauhan
-=======================================================================================================================================
+# Hi, I'm Parinay Chauhan
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parinay-chauhan-610763300/">

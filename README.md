@@ -39,13 +39,13 @@
 <!--START_SECTION:projects-->
 | Project | What it is | Live |
 | :--- | :--- | :--- |
-| [**AI-SEO-Rank-Tracker**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | AI SEO intelligence platform combining headless web scraping, Google Gemini AI audits, and automated SERP keyword rank tracking. | [Live Demo](https://your-ai-seo-url.vercel.app) |
-| [**JobMatrix**](https://github.com/Parinay-Chauhan/JobMatrix) | Full-stack MERN (MongoDB, Express 5, React 19, Node.js + TypeScript) recruitment platform with ATS resume optimizer, real-time WebSockets, and hardened auth. | [Live Demo](https://your-jobmatrix-url.vercel.app) |
-| [**ULTRONE**](https://github.com/Parinay-Chauhan/Ultrone) | Full-stack AI writing assistant powered by Google Gemini AI with a React frontend and Node.js backend. | [Live Demo](https://your-ultrone-url.vercel.app) |
-| [**JanathaGarage**](https://github.com/Parinay-Chauhan/JanathaGarage) | On-demand marketplace connecting vehicle owners and households with verified mechanics, electricians, and technicians in real time. | [Live Demo](https://your-janathagarage-url.vercel.app) |
-| [**Luxi-Luther**](https://github.com/Parinay-Chauhan/Luxi-luther) | Online storefront built for showcasing and browsing curated products. | [Live Demo](https://your-luxi-url.vercel.app) |
-| [**Vital**](https://github.com/Parinay-Chauhan/Vital-main) | Full-stack supplement recommendation platform using Biomedical NER and the NIH DSLD database. | [Live Demo](https://your-vital-url.vercel.app) |
-| [**Moterbike**](https://github.com/Parinay-Chauhan/Moterbike) | Single-page Royal Enfield experience with bike highlights, comparison engine, EMI calculator, and WhatsApp lead capture. | [Live Demo](https://your-moterbike-url.vercel.app) |
+| [**AI-SEO-Rank-Tracker**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | AI SEO intelligence platform combining headless web scraping, Google Gemini AI audits, and automated SERP keyword rank tracking. | [Live Demo](https://ai-seo-rank-tracker-seven.vercel.app/) |
+| [**JobMatrix**](https://github.com/Parinay-Chauhan/JobMatrix) | Full-stack MERN (MongoDB, Express 5, React 19, Node.js + TypeScript) recruitment platform with ATS resume optimizer, real-time WebSockets, and hardened auth. | [Live Demo](https://job-matrix-tau.vercel.app/) |
+| [**ULTRONE**](https://github.com/Parinay-Chauhan/Ultrone) | Full-stack AI writing assistant powered by Google Gemini AI with a React frontend and Node.js backend. | [Live Demo](https://mejor-project-sigma.vercel.app/) |
+| [**JanathaGarage**](https://github.com/Parinay-Chauhan/JanathaGarag) | On-demand marketplace connecting vehicle owners and households with verified mechanics, electricians, and technicians in real time. | [Live Demo](https://janatha-garage-theta.vercel.app/) |
+| [**Luxi-Luther**](https://github.com/Parinay-Chauhan/Luxi-luther) | Online storefront built for showcasing and browsing curated products. | [Live Demo](https://luxi-luther.vercel.app/) |
+| [**Vital**](https://github.com/Parinay-Chauhan/Vital-main) | Full-stack supplement recommendation platform using Biomedical NER and the NIH DSLD database. | [Live Demo](https://vital-main-nine.vercel.app/) |
+| [**Moterbike**](https://github.com/Parinay-Chauhan/Moterbike) | Single-page Royal Enfield experience with bike highlights, comparison engine, EMI calculator, and WhatsApp lead capture. | [Live Demo](https://moterbike.vercel.app/) |
 <!--END_SECTION:projects-->
 
 <p align="left">

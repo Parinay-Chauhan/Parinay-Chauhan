@@ -13,33 +13,13 @@ Hi My name is Parinay Chauhan
   </a>
 </p>
 
-🚀 What I'm doing now
------------------------
+## 🚀 What I'm doing now
 
-🔭 I’m currently working on
+- 🔭 **Working on:** Full-stack web apps (React, Node.js, MongoDB), DSA problem-solving, and Python tools/games.
+- 🌱 **Learning:** Advanced JavaScript & backend architecture, DSA, ML basics, and system design.
+- 💬 **Ask me about:** C, C++, JavaScript, Python, React, Tailwind CSS, Node.js, Express, MongoDB, Git & GitHub.
 
-Building full-stack web applications using React, Node.js, and MongoDB
-
-Improving problem-solving skills with Data Structures & Algorithms (DSA)
-
-Developing small games and projects using Python.
-
-🌱 I’m currently learning
-
-Advanced JavaScript and backend development
-
-Data Structures & Algorithms
-
-Basics of Machine Learning and system design.
-
-💬 Ask me about
-
-C, C++, JavaScript, Python
-
-Web development (React, TailwindCSS, Node.js, Express, MongoDB )
-
-Git, GitHub, and project setup.
------------------------
+---
 
 ## 📈 Impact
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Parinay Chauhan, a Full-Stack & Backend Engineer specializing in resilient Node.js architectures, real-time communication, and intelligent AI/LLM integrations">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0612"/><stop offset="1" stop-color="#1a0f33"/></linearGradient>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#7a4fc4"><animate attributeName="stop-color" values="#7a4fc4;#ffc86b;#7a4fc4" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ffc86b"><animate attributeName="stop-color" values="#ffc86b;#7a4fc4;#ffc86b" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#7a4fc4" stop-opacity=".55"/><stop offset="1" stop-color="#7a4fc4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#ffc86b" stop-opacity=".35"/><stop offset="1" stop-color="#ffc86b" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect x="40" y="50" width="180" height="180" rx="36"/></clipPath>
+<clipPath id="c"><rect width="1000" height="300" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.name{font-size:50px;font-weight:800;fill:url(#name)}
+.tag{font-size:22px;font-weight:600;fill:#c9b8ee;opacity:0}
+.num{font-size:22px;font-weight:800;fill:#ffffff}
+.lab{font-size:12px;fill:#c9b8ee;letter-spacing:1px;text-transform:uppercase}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t0{opacity:1}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<circle cx="120" cy="140" r="220" fill="url(#g1)"><animate attributeName="cx" values="120;220;120" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="60" r="200" fill="url(#g2)"><animate attributeName="cy" values="60;140;60" dur="11s" repeatCount="indefinite"/></circle>
+<g stroke="#7a4fc4" stroke-opacity=".12"><line x1="0" y1="0" x2="0" y2="300"/><line x1="50" y1="0" x2="50" y2="300"/><line x1="100" y1="0" x2="100" y2="300"/><line x1="150" y1="0" x2="150" y2="300"/><line x1="200" y1="0" x2="200" y2="300"/><line x1="250" y1="0" x2="250" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="350" y1="0" x2="350" y2="300"/><line x1="400" y1="0" x2="400" y2="300"/><line x1="450" y1="0" x2="450" y2="300"/><line x1="500" y1="0" x2="500" y2="300"/><line x1="550" y1="0" x2="550" y2="300"/><line x1="600" y1="0" x2="600" y2="300"/><line x1="650" y1="0" x2="650" y2="300"/><line x1="700" y1="0" x2="700" y2="300"/><line x1="750" y1="0" x2="750" y2="300"/><line x1="800" y1="0" x2="800" y2="300"/><line x1="850" y1="0" x2="850" y2="300"/><line x1="900" y1="0" x2="900" y2="300"/><line x1="950" y1="0" x2="950" y2="300"/><line x1="1000" y1="0" x2="1000" y2="300"/><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="50" x2="1000" y2="50"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="150" x2="1000" y2="150"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="250" x2="1000" y2="250"/><line x1="0" y1="300" x2="1000" y2="300"/></g>
+<g style="animation:float 4s ease-in-out infinite"><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPGRlZnM+CiAgICA8IS0tIERlZXAgUGx1bS1JbmRpZ28gRGFyayBDYXJkIEdyYWRpZW50IG1hdGNoaW5nIGRhcmsgYmFubmVyIHRoZW1lIC0tPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkYXJrQmdHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzE3MTAyOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iIzIyMTczZCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMyZDIwMzYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgPCEtLSBXYXJtIFBlYWNoLXRvLUxhdmVuZGVyIEdyYWRpZW50IG1hdGNoaW5nICdQYXJpbmF5IENoYXVoYW4nIGhlYWRpbmcgLS0+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImRhcmtUZXh0R3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmMmI4ODYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNkODlhYTgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjYTU3Y2U2Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgoKICAgIDwhLS0gU3VidGxlIFZpb2xldC10by1XYXJtIEJvcmRlciBHcmFkaWVudCAtLT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZGFya0JvcmRlckdyYWQiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjN2M1Y2Q2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2M5OTM3YyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDwhLS0gT3V0ZXIgU3F1aXJjbGUgRnJhbWUgLS0+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iNDcyIiBoZWlnaHQ9IjQ3MiIgcng9IjExMiIgZmlsbD0idXJsKCNkYXJrQmdHcmFkKSIgc3Ryb2tlPSJ1cmwoI2RhcmtCb3JkZXJHcmFkKSIgc3Ryb2tlLXdpZHRoPSI4Ii8+CgogIDwhLS0gU3VidGxlIElubmVyIEhpZ2hsaWdodCAtLT4KICA8cmVjdCB4PSIzNiIgeT0iMzYiIHdpZHRoPSI0NDAiIGhlaWdodD0iNDQwIiByeD0iOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTIiIHN0cm9rZS13aWR0aD0iMyIvPgoKICA8IS0tIFN1YnRsZSBUZWNobmljYWwgR3JpZCBMaW5lcyAtLT4KICA8ZyBzdHJva2U9IiNhNThjZTgiIHN0cm9rZS1vcGFjaXR5PSIwLjEyIiBzdHJva2Utd2lkdGg9IjIiPgogICAgPGxpbmUgeDE9IjE3MCIgeTE9IjM2IiB4Mj0iMTcwIiB5Mj0iNDc2Ii8+CiAgICA8bGluZSB4MT0iMzQyIiB5MT0iMzYiIHgyPSIzNDIiIHkyPSI0NzYiLz4KICAgIDxsaW5lIHgxPSIzNiIgeTE9IjE3MCIgeDI9IjQ3NiIgeTI9IjE3MCIvPgogICAgPGxpbmUgeDE9IjM2IiB5MT0iMzQyIiB4Mj0iNDc2IiB5Mj0iMzQyIi8+CiAgPC9nPgoKICA8IS0tIENyaXNwIFBDIE1vbm9ncmFtIC0tPgogIDx0ZXh0IHg9IjI1NiIgeT0iMjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIgogICAgICAgIGZvbnQtZmFtaWx5PSInSW50ZXInLCAnU2Vnb2UgVUknLCBzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiCiAgICAgICAgZm9udC13ZWlnaHQ9IjgwMCIgZm9udC1zaXplPSIyMTAiIGxldHRlci1zcGFjaW5nPSItOCIgZmlsbD0idXJsKCNkYXJrVGV4dEdyYWQpIj5QQzwvdGV4dD4KPC9zdmc+Cg==" alt="Parinay Chauhan Logo" x="40" y="50" width="180" height="180" clip-path="url(#r)"/>
+<rect x="40" y="50" width="180" height="180" rx="36" fill="none" stroke="#7a4fc4" stroke-width="2"/></g>
+<text class="name" x="250" y="118" style="animation:rise .8s backwards">Parinay Chauhan</text>
+<text class="tag t0" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:0s">Full-Stack Developer</text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:3s">AI & Real-Time Systems Builder</text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:6s">DevOps · Cloud · AI · SEO </text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:9s">Backend & API Engineer</text>
+<g style="animation:rise .8s 0.4s backwards"><rect x="250" y="205" width="160" height="58" rx="14" fill="#ffffff14" stroke="#7a4fc4aa"/>
+<text x="330" y="233" text-anchor="middle" class="num">300+</text><text x="330" y="252" text-anchor="middle" class="lab">DSA Question</text></g>
+<g style="animation:rise .8s 0.52s backwards"><rect x="425" y="205" width="160" height="58" rx="14" fill="#ffffff14" stroke="#7a4fc4aa"/>
+<text x="505" y="233" text-anchor="middle" class="num">10+</text><text x="505" y="252" text-anchor="middle" class="lab">Projects Built</text></g>
+<g style="animation:rise .8s 0.64s backwards"><rect x="600" y="205" width="160" height="58" rx="14" fill="#ffffff14" stroke="#7a4fc4aa"/>
+<text x="680" y="233" text-anchor="middle" class="num">15+</text><text x="680" y="252" text-anchor="middle" class="lab">Core Technologies</text></g>
+<g style="animation:rise .8s 0.76s backwards"><rect x="775" y="205" width="160" height="58" rx="14" fill="#ffffff14" stroke="#7a4fc4aa"/>
+<text x="855" y="233" text-anchor="middle" class="num">40+</text><text x="855" y="252" text-anchor="middle" class="lab">Code Repositories</text></g>
+
+</g></svg>

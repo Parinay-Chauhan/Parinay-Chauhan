@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/main/assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/main/assets/banner-dark.svg" />
-    <img src="./assets/banner-dark.svg" alt="Parinay Chauhan Banner" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/main/assets/banner-light.svg" />
+    <img src="https://raw.githubusercontent.com/Parinay-Chauhan/Parinay-Chauhan/main/assets/banner-dark.svg" alt="Parinay Chauhan Banner" width="100%" />
   </picture>
 </p>
 

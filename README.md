@@ -46,7 +46,7 @@
 <!--START_SECTION:projects-->
 | Project | What it is | Live |
 | :--- | :--- | :--- |
-| [**Portfolio**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | Personal Portfolio Project | [Live Demo](https://parinaychauhan.vercel.app/) |
+| [**Portfolio**](https://github.com/Parinay-Chauhan/portfolio) | Personal Portfolio Project | [Live Demo](https://parinaychauhan.vercel.app/) |
 | [**AI-SEO-Rank-Tracker**](https://github.com/Parinay-Chauhan/AI-SEO-Rank-Tracker) | AI SEO intelligence platform combining headless web scraping, Google Gemini AI audits, and automated SERP keyword rank tracking. | [Live Demo](https://ai-seo-rank-tracker-seven.vercel.app/) |
 | [**JobMatrix**](https://github.com/Parinay-Chauhan/JobMatrix) | Full-stack recruitment platform with ATS resume optimizer, real-time WebSockets, and hardened auth. | [Live Demo](https://job-matrix-tau.vercel.app/) |
 | [**ULTRONE**](https://github.com/Parinay-Chauhan/Ultrone) | Full-stack AI writing assistant powered by Google Gemini AI with a React frontend and Node.js backend. | [Live Demo](https://mejor-project-sigma.vercel.app/) |
